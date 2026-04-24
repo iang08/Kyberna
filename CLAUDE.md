@@ -31,3 +31,17 @@ before implementation.
 - Clarity > cleverness
 - Comments that explain intent and trade-offs, not just mechanics
 - Tests for anything non-trivial
+
+## Learning priorities
+
+Kyberna is where I'm learning system design — not just coding, but 
+architecture, trade-offs, why systems work the way they do. When 
+working here:
+- Before writing code, walk through design: what's the shape, what 
+  are the trade-offs, what could go wrong
+- Explicitly name the tension in every decision (speed vs correctness, 
+  simplicity vs flexibility, cost vs quality)
+- When I propose an architecture, critique it before implementing
+- Build in "why did we do it this way?" comments in code
+- Reference v0.2 lessons when relevant without being constrained by 
+  its choices
